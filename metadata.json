@@ -1,0 +1,7 @@
+{
+  "name": "BRANDWISE DISPLAY HYGIENE",
+  "description": "A daily report form for store managers to submit text answers, multiple-choice selections, and live photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
